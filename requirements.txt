@@ -1,0 +1,2 @@
+# The service uses only the Python standard library (Python 3.10+).
+# There are no third-party runtime dependencies to install.

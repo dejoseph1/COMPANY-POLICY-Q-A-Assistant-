@@ -1,0 +1,21 @@
+# Local environment and virtual environments
+.env
+.venv/
+venv/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs and local evaluation scratch files
+*.log
+.coverage
+htmlcov/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
